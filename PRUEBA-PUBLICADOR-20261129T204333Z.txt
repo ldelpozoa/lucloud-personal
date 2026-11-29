@@ -1,3 +1,0 @@
-Fichero de prueba del publicador por identidad.
-tarjeta t_c76543bf · sello 20261129T204333Z · PRUEBA-PUBLICADOR-20261129T204333Z.txt
-Se borra en la misma prueba. Si lo ves, algo fallo.
